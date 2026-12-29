@@ -1,0 +1,3 @@
+[INFO] Starting up
+[WARN] Incompatible version: some features may not apply
+[ERROR] Fatal Error: bootstrap has failed to load
